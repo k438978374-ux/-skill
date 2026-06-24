@@ -1,0 +1,7 @@
+interface:
+  display_name: "微信小程序"
+  short_description: "按微信官方框架、组件、API和隐私规则编写小程序项目"
+  default_prompt: "Use $wechat-mini-program to build or review a WeChat Mini Program with official framework, component, API, and privacy rules."
+
+policy:
+  allow_implicit_invocation: true
